@@ -173,6 +173,47 @@ print("Updated Marks:", s1.get_marks())
 #Q5 topic Function Over Riding
 
 
+class Shape:
+    def area(self):
+        pass
+
+
+class Circle(Shape):
+    def area(self):
+        r = 5
+        print("Circle Area:", 3.14 * r * r)
+
+
+class Rectangle(Shape):
+    def area(self):
+        length = 10
+        width = 5
+        print("Rectangle Area:", length * width)
+
+
+class Triangle(Shape):
+    def area(self):
+        base = 10
+        height = 5
+        print("Triangle Area:", 0.5 * base * height)
+
+
+# Creating Objects
+
+c = Circle()
+r = Rectangle()
+t = Triangle()
+
+
+# Calling Methods
+
+c.area()
+r.area()
+t.area()
+
+
+
+
 
 
 
