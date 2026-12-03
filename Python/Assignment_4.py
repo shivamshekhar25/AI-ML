@@ -214,6 +214,46 @@ t.area()
 
 
 
+#Q5
+
+
+class Vehicle:
+
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+
+class Car(Vehicle):
+
+    def __init__(self, brand, model, seats):
+        super().__init__(brand, model)
+        self.seats = seats
+
+
+class Bike(Vehicle):
+
+    def __init__(self, brand, model, engine_cc):
+        super().__init__(brand, model)
+        self.engine_cc = engine_cc
+
+
+car1 = Car("Toyota", "Fortuner", 7)
+bike1 = Bike("Royal Enfield", "Classic 350", 350)
+
+print("Car Details:")
+print(car1.brand)
+print(car1.model)
+print(car1.seats)
+
+print("\nBike Details:")
+print(bike1.brand)
+print(bike1.model)
+print(bike1.engine_cc)
+
+
+
+
 
 
 
