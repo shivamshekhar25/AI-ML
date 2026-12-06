@@ -9,3 +9,6 @@ except ValueError:
 
 else:
     print(f"Ans={ans}")
+
+finally:
+    print("end of Program")

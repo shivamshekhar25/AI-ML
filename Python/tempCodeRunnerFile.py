@@ -1,5 +1,3 @@
 
-# s=open("data.txt","a") #write operation append mood
-# p=s.write("\nappend new line (my name is shivam)")
-# print(p)
-
+# import json
+# jsn_file='{"Name": "Shiavm","student" :true}'
